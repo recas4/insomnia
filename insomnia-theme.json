@@ -106,9 +106,6 @@
         "editor.wordHighlightStrongBorder": "#3a5060",
         "editor.findMatchBackground": "#8cc7f344",
         "editor.findMatchBorder": "#8cc7f3",
-        {
-            "documentation": "This configuration sets the background color for highlighting find matches in the VS Code editor within the Insomnia theme. The value '#8cc7f322' is a hexadecimal color code with an alpha channel, representing a semi-transparent green shade for better visibility of search results."
-        }
         "editor.findMatchHighlightBackground": "#8cc7f322",
         "editor.findMatchHighlightBorder": "#8cc7f366",
         "editor.findRangeHighlightBackground": "#1e1e2a",

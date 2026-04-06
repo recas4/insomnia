@@ -3,6 +3,7 @@
     "displayName": "Insomnia",
     "description": "A dark monochrome theme with blue accents",
     "version": "0.1.0",
+    "publisher": "Behrami",
     "engines": {
         "vscode": "^1.70.0"
     },
@@ -17,5 +18,19 @@
                 "path": "./insomnia-theme.json"
             }
         ]
+    },
+    "keywords": [
+        "dark",
+        "theme",
+        "monochrome",
+        "blue"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/QendrimBehrami/insomnia"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "Qendrim Behrami"
     }
 }
