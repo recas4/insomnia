@@ -1,0 +1,21 @@
+{
+    "name": "insomnia",
+    "displayName": "Insomnia",
+    "description": "A dark monochrome theme with blue accents",
+    "version": "0.1.0",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Insomnia",
+                "uiTheme": "vs-dark",
+                "path": "./insomnia-theme.json"
+            }
+        ]
+    }
+}
