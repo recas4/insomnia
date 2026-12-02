@@ -1,0 +1,23 @@
+{
+    "name": "Insomnia",
+    "background": "#111116",
+    "foreground": "#F5F5F5",
+    "cursorColor": "#FFFFFF",
+    "selectionBackground": "#303F4D",
+    "black": "#1A1A1A",
+    "red": "#FF4444",
+    "green": "#8FD4C4",
+    "yellow": "#D4A84B",
+    "blue": "#8CC7F3",
+    "purple": "#C792EA",
+    "cyan": "#7FC8D8",
+    "white": "#E0E0E0",
+    "brightBlack": "#7E7E7E",
+    "brightRed": "#FF7070",
+    "brightGreen": "#B2E4D8",
+    "brightYellow": "#E6C27A",
+    "brightBlue": "#A0D4FF",
+    "brightPurple": "#DBB5F2",
+    "brightCyan": "#A6DCE6",
+    "brightWhite": "#FFFFFF"
+}

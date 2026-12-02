@@ -1,0 +1,21 @@
+# Insomnia colors for Starship
+# Merge these blocks into your ~/.config/starship.toml
+
+[character]
+success_symbol = "[❯](bold #8cc7f3)"
+error_symbol = "[❯](bold #ff4444)"
+
+[directory]
+style = "bold #8cc7f3"
+
+[git_branch]
+style = "bold #c792ea"
+
+[git_status]
+style = "bold #ff7070"
+
+[package]
+style = "bold #8fd4c4"
+
+[rust]
+style = "bold #a0d4ff"
