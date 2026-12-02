@@ -1,41 +1,41 @@
 {
-    "name": "insomnia",
-    "displayName": "Insomnia",
-    "description": "A dark monochrome theme with blue accents",
-    "version": "0.2.0",
-    "publisher": "recas4",
-    "engines": {
-        "vscode": "^1.70.0"
-    },
-    "categories": [
-        "Themes"
-    ],
-    "contributes": {
-        "themes": [
-            {
-                "label": "Insomnia",
-                "uiTheme": "vs-dark",
-                "path": "./insomnia-theme.json"
-            }
-        ]
-    },
-    "keywords": [
-        "dark",
-        "theme",
-        "monochrome",
-        "blue"
-    ],
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/recas4/insomnia"
-    },
-    "license": "MIT",
-    "author": {
-        "name": "Qendrim Behrami"
-    },
-    "icon": "icon.png",
-    "galleryBanner": {
-        "color": "#111116",
-        "theme": "dark"
-    }
+  "name": "insomnia-color-theme",
+  "displayName": "Insomnia",
+  "description": "A dark monochrome theme with blue accents",
+  "version": "0.2.0",
+  "publisher": "recas4",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Insomnia",
+        "uiTheme": "vs-dark",
+        "path": "./insomnia-theme.json"
+      }
+    ]
+  },
+  "keywords": [
+    "dark",
+    "theme",
+    "monochrome",
+    "blue"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/recas4/insomnia"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Qendrim Behrami"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#111116",
+    "theme": "dark"
+  }
 }
