@@ -2,7 +2,7 @@
   "name": "insomnia-color-theme",
   "displayName": "Insomnia",
   "description": "A dark monochrome theme with blue accents",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "recas4",
   "engines": {
     "vscode": "^1.70.0"

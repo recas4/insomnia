@@ -2,7 +2,7 @@
 
 A dark, almost monochrome theme with blue accents.
 
-<!-- screenshot.png: add a VS Code screenshot here -->
+![Insomnia in VS Code](screenshot.png)
 
 ## Install
 
